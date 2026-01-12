@@ -4,14 +4,14 @@ This project automates the main user journeys of "https://www.hepsiburada.com/" 
 
 Used Tools & Technologies:
 
-*Java (JDK 21) — programming language 
-*Maven — build and dependency management 
-*Selenium WebDriver — browser automation 
-*TestNG — test framework and annotations 
-*Extent Reports — test reporting with HTML output 
-*RestAssured — API testing and validation  
-*IntelliJ IDEA — development environment 
-*Git / GitHub — version control
+* Java (JDK 21) — programming language 
+* Maven — build and dependency management 
+* Selenium WebDriver — browser automation 
+* TestNG — test framework and annotations 
+* Extent Reports — test reporting with HTML output 
+* RestAssured — API testing and validation  
+* IntelliJ IDEA — development environment 
+* Git / GitHub — version control
 
 You can change the browser from testng.xml files
 
