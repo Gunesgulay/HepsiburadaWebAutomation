@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Hepsiburada Test Suite">
+    <listeners>
+        <listener class-name="com.hepsiburada.listener.Listener"/>
+    </listeners>
+    <test name="Hepsiburada Web Automation Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.hepsiburada.test.Case1_ProductReviewVotingTest"/>
+            <class name="com.hepsiburada.test.Case2_LowestPriceProductTest"/>
+            <class name="com.hepsiburada.test.Case3_CartPriceVerificationTest"/>
+        </classes>
+    </test>
+</suite>
